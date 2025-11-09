@@ -1,0 +1,41 @@
+C:\Users\Denis\Documents\projects C#\sys_programming6\obj\Debug\net9.0-windows\MainWindow.g.cs
+C:\Users\Denis\Documents\projects C#\sys_programming6\obj\Debug\net9.0-windows\App.g.cs
+C:\Users\Denis\Documents\projects C#\sys_programming6\obj\Debug\net9.0-windows\sys_programming6_MarkupCompile.cache
+C:\Users\Denis\Documents\projects C#\sys_programming6\obj\Debug\net9.0-windows\sys_programming6_MarkupCompile.lref
+C:\Users\Denis\Documents\projects C#\sys_programming6\bin\Debug\net9.0-windows\sys_programming6.exe
+C:\Users\Denis\Documents\projects C#\sys_programming6\bin\Debug\net9.0-windows\sys_programming6.deps.json
+C:\Users\Denis\Documents\projects C#\sys_programming6\bin\Debug\net9.0-windows\sys_programming6.runtimeconfig.json
+C:\Users\Denis\Documents\projects C#\sys_programming6\bin\Debug\net9.0-windows\sys_programming6.dll
+C:\Users\Denis\Documents\projects C#\sys_programming6\bin\Debug\net9.0-windows\sys_programming6.pdb
+C:\Users\Denis\Documents\projects C#\sys_programming6\obj\Debug\net9.0-windows\MainWindow.baml
+C:\Users\Denis\Documents\projects C#\sys_programming6\obj\Debug\net9.0-windows\sys_programming6.g.resources
+C:\Users\Denis\Documents\projects C#\sys_programming6\obj\Debug\net9.0-windows\sys_programming6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Denis\Documents\projects C#\sys_programming6\obj\Debug\net9.0-windows\sys_programming6.AssemblyInfoInputs.cache
+C:\Users\Denis\Documents\projects C#\sys_programming6\obj\Debug\net9.0-windows\sys_programming6.AssemblyInfo.cs
+C:\Users\Denis\Documents\projects C#\sys_programming6\obj\Debug\net9.0-windows\sys_programming6.csproj.CoreCompileInputs.cache
+C:\Users\Denis\Documents\projects C#\sys_programming6\obj\Debug\net9.0-windows\sys_programming6.dll
+C:\Users\Denis\Documents\projects C#\sys_programming6\obj\Debug\net9.0-windows\refint\sys_programming6.dll
+C:\Users\Denis\Documents\projects C#\sys_programming6\obj\Debug\net9.0-windows\sys_programming6.pdb
+C:\Users\Denis\Documents\projects C#\sys_programming6\obj\Debug\net9.0-windows\sys_programming6.genruntimeconfig.cache
+C:\Users\Denis\Documents\projects C#\sys_programming6\obj\Debug\net9.0-windows\ref\sys_programming6.dll
+C:\Users\Shadow\Source\Repos\Sys_Programming6\bin\Debug\net9.0-windows\sys_programming6.exe
+C:\Users\Shadow\Source\Repos\Sys_Programming6\bin\Debug\net9.0-windows\sys_programming6.deps.json
+C:\Users\Shadow\Source\Repos\Sys_Programming6\bin\Debug\net9.0-windows\sys_programming6.runtimeconfig.json
+C:\Users\Shadow\Source\Repos\Sys_Programming6\bin\Debug\net9.0-windows\sys_programming6.dll
+C:\Users\Shadow\Source\Repos\Sys_Programming6\bin\Debug\net9.0-windows\sys_programming6.pdb
+C:\Users\Shadow\Source\Repos\Sys_Programming6\obj\Debug\net9.0-windows\MainWindow.g.cs
+C:\Users\Shadow\Source\Repos\Sys_Programming6\obj\Debug\net9.0-windows\App.g.cs
+C:\Users\Shadow\Source\Repos\Sys_Programming6\obj\Debug\net9.0-windows\sys_programming6_MarkupCompile.cache
+C:\Users\Shadow\Source\Repos\Sys_Programming6\obj\Debug\net9.0-windows\sys_programming6_MarkupCompile.lref
+C:\Users\Shadow\Source\Repos\Sys_Programming6\obj\Debug\net9.0-windows\MainWindow.baml
+C:\Users\Shadow\Source\Repos\Sys_Programming6\obj\Debug\net9.0-windows\sys_programming6.g.resources
+C:\Users\Shadow\Source\Repos\Sys_Programming6\obj\Debug\net9.0-windows\sys_programming6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Shadow\Source\Repos\Sys_Programming6\obj\Debug\net9.0-windows\sys_programming6.AssemblyInfoInputs.cache
+C:\Users\Shadow\Source\Repos\Sys_Programming6\obj\Debug\net9.0-windows\sys_programming6.AssemblyInfo.cs
+C:\Users\Shadow\Source\Repos\Sys_Programming6\obj\Debug\net9.0-windows\sys_programming6.csproj.CoreCompileInputs.cache
+C:\Users\Shadow\Source\Repos\Sys_Programming6\obj\Debug\net9.0-windows\sys_programming6.sourcelink.json
+C:\Users\Shadow\Source\Repos\Sys_Programming6\obj\Debug\net9.0-windows\sys_programming6.dll
+C:\Users\Shadow\Source\Repos\Sys_Programming6\obj\Debug\net9.0-windows\refint\sys_programming6.dll
+C:\Users\Shadow\Source\Repos\Sys_Programming6\obj\Debug\net9.0-windows\sys_programming6.pdb
+C:\Users\Shadow\Source\Repos\Sys_Programming6\obj\Debug\net9.0-windows\sys_programming6.genruntimeconfig.cache
+C:\Users\Shadow\Source\Repos\Sys_Programming6\obj\Debug\net9.0-windows\ref\sys_programming6.dll
